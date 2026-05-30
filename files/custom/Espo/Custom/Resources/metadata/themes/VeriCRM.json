@@ -1,0 +1,12 @@
+{
+  "isDark": false,
+  "background": "#F7F7F5",
+  "textColor": "#1A1A1A",
+  "linkColor": "#3B5BDB",
+  "primaryColor": "#1A1A1A",
+  "secondaryColor": "#8A8A85",
+  "fontFamily": "-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif",
+  "fontSize": 14,
+  "navbarStaticBackgroundColor": "#FFFFFF",
+  "navbarHeight": 43
+}

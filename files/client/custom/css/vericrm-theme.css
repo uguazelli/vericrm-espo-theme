@@ -1,0 +1,620 @@
+/* =============================================================
+   VeriCRM Theme
+   All rules are scoped to body[data-theme-name="VeriCRM"] so other themes
+   are completely unaffected.
+
+   Palette:
+     #F7F7F5  main background (warm off-white)
+     #FFFFFF  cards, panels, surfaces
+     #E8E8E5  subtle borders / dividers
+     #1A1A1A  primary text, headings, buttons
+     #8A8A85  secondary / muted text
+     #3B5BDB  links, focus rings
+     #E6EDFE  hawkes blue  — active nav, info badges
+     #FFF8BB  buttermilk   — warning badges
+     #FCE5F3  wisp pink    — danger tags
+     #E2F5EA  soft green   — success labels
+   ============================================================= */
+
+/* ── Global ───────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #1A1A1A;
+  background-color: #F7F7F5;
+  -webkit-font-smoothing: antialiased;
+}
+
+body[data-theme-name="VeriCRM"] a {
+  color: #3B5BDB;
+  text-decoration: none;
+}
+
+body[data-theme-name="VeriCRM"] a:hover {
+  color: #2C46C0;
+  text-decoration: underline;
+}
+
+/* ── Navbar ───────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .navbar {
+  background-color: #FFFFFF !important;
+  border-bottom: 1px solid #E8E8E5 !important;
+  box-shadow: none !important;
+  min-height: 52px;
+}
+
+body[data-theme-name="VeriCRM"] .navbar-inverse {
+  background-color: #FFFFFF !important;
+  border-color: #E8E8E5 !important;
+}
+
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-brand,
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-nav > li > a,
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-nav > li > a:hover {
+  color: #1A1A1A !important;
+}
+
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-nav > .active > a,
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-nav > .active > a:hover,
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-nav > .active > a:focus {
+  background-color: #E6EDFE !important;
+  color: #1A1A1A !important;
+}
+
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-nav > li > a:hover,
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-nav > li > a:focus {
+  background-color: #F7F7F5 !important;
+  color: #1A1A1A !important;
+}
+
+body[data-theme-name="VeriCRM"] .navbar-brand {
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  font-size: 16px;
+  padding: 14px 16px;
+}
+
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-toggle {
+  border-color: #E8E8E5;
+}
+
+body[data-theme-name="VeriCRM"] .navbar-inverse .navbar-toggle .icon-bar {
+  background-color: #1A1A1A;
+}
+
+/* ── Side menu ────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .menu-container,
+body[data-theme-name="VeriCRM"] #menu {
+  background-color: #FFFFFF !important;
+  border-right: 1px solid #E8E8E5 !important;
+}
+
+body[data-theme-name="VeriCRM"] .side-menu,
+body[data-theme-name="VeriCRM"] .navbar-side {
+  background-color: #FFFFFF !important;
+}
+
+body[data-theme-name="VeriCRM"] .side-menu a,
+body[data-theme-name="VeriCRM"] .navbar-side .nav > li > a {
+  color: #4A4A45 !important;
+  border-radius: 6px;
+  margin: 1px 8px;
+  padding: 8px 12px;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+body[data-theme-name="VeriCRM"] .side-menu a:hover,
+body[data-theme-name="VeriCRM"] .navbar-side .nav > li > a:hover {
+  background-color: #F7F7F5 !important;
+  color: #1A1A1A !important;
+  text-decoration: none;
+}
+
+body[data-theme-name="VeriCRM"] .side-menu .active > a,
+body[data-theme-name="VeriCRM"] .navbar-side .nav > li.active > a {
+  background-color: #E6EDFE !important;
+  color: #1A1A1A !important;
+  font-weight: 600;
+}
+
+/* ── Main content ─────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .main-content,
+body[data-theme-name="VeriCRM"] #main {
+  background-color: #F7F7F5;
+}
+
+body[data-theme-name="VeriCRM"] .page-header {
+  border-bottom: 1px solid #E8E8E5;
+  margin: 0 0 20px 0;
+  padding-bottom: 12px;
+}
+
+body[data-theme-name="VeriCRM"] .page-header h1,
+body[data-theme-name="VeriCRM"] .page-header h2,
+body[data-theme-name="VeriCRM"] .page-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin: 0;
+  letter-spacing: -0.3px;
+}
+
+/* ── Panels / Cards ───────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .panel {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E8E5;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+body[data-theme-name="VeriCRM"] .panel-heading {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E8E8E5;
+  border-radius: 10px 10px 0 0 !important;
+  padding: 12px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1A1A1A;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+body[data-theme-name="VeriCRM"] .panel-body {
+  padding: 16px;
+}
+
+body[data-theme-name="VeriCRM"] .panel-default > .panel-heading {
+  background-color: #FFFFFF;
+  color: #1A1A1A;
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .btn {
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 14px;
+  border: 1px solid transparent;
+  transition: background 0.12s, border-color 0.12s, box-shadow 0.12s;
+  box-shadow: none;
+  line-height: 1.4;
+}
+
+body[data-theme-name="VeriCRM"] .btn-primary {
+  background-color: #1A1A1A;
+  border-color: #1A1A1A;
+  color: #FFFFFF;
+}
+
+body[data-theme-name="VeriCRM"] .btn-primary:hover,
+body[data-theme-name="VeriCRM"] .btn-primary:focus {
+  background-color: #333333;
+  border-color: #333333;
+  color: #FFFFFF;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+body[data-theme-name="VeriCRM"] .btn-default {
+  background-color: #FFFFFF;
+  border-color: #D4D4D0;
+  color: #1A1A1A;
+}
+
+body[data-theme-name="VeriCRM"] .btn-default:hover,
+body[data-theme-name="VeriCRM"] .btn-default:focus {
+  background-color: #F7F7F5;
+  border-color: #C0C0BB;
+  color: #1A1A1A;
+}
+
+body[data-theme-name="VeriCRM"] .btn-success {
+  background-color: #2D7A4F;
+  border-color: #2D7A4F;
+  color: #FFFFFF;
+}
+
+body[data-theme-name="VeriCRM"] .btn-success:hover,
+body[data-theme-name="VeriCRM"] .btn-success:focus {
+  background-color: #246040;
+  border-color: #246040;
+  color: #FFFFFF;
+}
+
+body[data-theme-name="VeriCRM"] .btn-danger {
+  background-color: #FFFFFF;
+  border-color: #D4D4D0;
+  color: #C0392B;
+}
+
+body[data-theme-name="VeriCRM"] .btn-danger:hover,
+body[data-theme-name="VeriCRM"] .btn-danger:focus {
+  background-color: #FFF0EE;
+  border-color: #C0392B;
+  color: #C0392B;
+}
+
+body[data-theme-name="VeriCRM"] .btn-link {
+  color: #3B5BDB;
+  font-weight: 500;
+}
+
+/* ── Tables ───────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .table {
+  color: #1A1A1A;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+}
+
+body[data-theme-name="VeriCRM"] .table > thead > tr > th {
+  background-color: #F7F7F5;
+  border-bottom: 1px solid #E8E8E5;
+  color: #8A8A85;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 10px 12px;
+}
+
+body[data-theme-name="VeriCRM"] .table > tbody > tr > td {
+  border-top: 1px solid #F0F0ED;
+  padding: 10px 12px;
+  vertical-align: middle;
+  color: #1A1A1A;
+}
+
+body[data-theme-name="VeriCRM"] .table > tbody > tr:hover > td {
+  background-color: #FAFAF8;
+}
+
+body[data-theme-name="VeriCRM"] .table-striped > tbody > tr:nth-of-type(odd) {
+  background-color: #FAFAF8;
+}
+
+/* ── Forms ────────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .form-control {
+  border: 1px solid #D4D4D0;
+  border-radius: 7px;
+  color: #1A1A1A;
+  background-color: #FFFFFF;
+  box-shadow: none;
+  font-size: 13.5px;
+  padding: 7px 10px;
+  height: auto;
+  transition: border-color 0.12s, box-shadow 0.12s;
+}
+
+body[data-theme-name="VeriCRM"] .form-control:focus {
+  border-color: #3B5BDB;
+  box-shadow: 0 0 0 3px rgba(59, 91, 219, 0.12);
+  outline: none;
+}
+
+body[data-theme-name="VeriCRM"] .form-control::placeholder {
+  color: #ADADAA;
+}
+
+body[data-theme-name="VeriCRM"] .control-label {
+  color: #4A4A45;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* ── Input groups (joined fields: salutation+name, type+phone) ─ */
+
+body[data-theme-name="VeriCRM"] .input-group .form-control {
+  border-radius: 0;
+}
+
+body[data-theme-name="VeriCRM"] .input-group .form-control:first-child,
+body[data-theme-name="VeriCRM"] .input-group-btn:first-child + .form-control {
+  border-radius: 7px 0 0 7px;
+}
+
+body[data-theme-name="VeriCRM"] .input-group .form-control:last-child {
+  border-radius: 0 7px 7px 0;
+}
+
+body[data-theme-name="VeriCRM"] .input-group-btn > .btn {
+  border-radius: 0;
+  border-color: #D4D4D0;
+  background-color: #FAFAF8;
+  color: #1A1A1A;
+  box-shadow: none;
+}
+
+body[data-theme-name="VeriCRM"] .input-group-btn:first-child > .btn {
+  border-radius: 7px 0 0 7px;
+  border-right: none;
+}
+
+body[data-theme-name="VeriCRM"] .input-group-btn:last-child > .btn {
+  border-radius: 0 7px 7px 0;
+  border-left: none;
+}
+
+body[data-theme-name="VeriCRM"] .input-group-btn > .btn:hover,
+body[data-theme-name="VeriCRM"] .input-group-btn > .btn:focus {
+  background-color: #F0F0ED;
+  border-color: #D4D4D0;
+  color: #1A1A1A;
+  box-shadow: none;
+}
+
+/* ── Select2 ──────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .select2-container .select2-choice,
+body[data-theme-name="VeriCRM"] .select2-container-multi .select2-choices {
+  border: 1px solid #D4D4D0;
+  border-radius: 7px;
+  background: #FFFFFF;
+  box-shadow: none;
+  color: #1A1A1A;
+}
+
+body[data-theme-name="VeriCRM"] .select2-container .select2-choice:hover,
+body[data-theme-name="VeriCRM"] .select2-drop {
+  border-color: #D4D4D0;
+}
+
+/* ── Labels / Badges / Tags ───────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .label {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 100px;
+  letter-spacing: 0.1px;
+}
+
+body[data-theme-name="VeriCRM"] .label-default {
+  background-color: #F0F0ED;
+  color: #4A4A45;
+}
+
+body[data-theme-name="VeriCRM"] .label-primary,
+body[data-theme-name="VeriCRM"] .badge {
+  background-color: #E6EDFE;
+  color: #2C46C0;
+}
+
+body[data-theme-name="VeriCRM"] .label-success {
+  background-color: #E2F5EA;
+  color: #1D5E35;
+}
+
+body[data-theme-name="VeriCRM"] .label-warning {
+  background-color: #FFF8BB;
+  color: #7A6500;
+}
+
+body[data-theme-name="VeriCRM"] .label-danger {
+  background-color: #FCE5F3;
+  color: #8B1A6B;
+}
+
+body[data-theme-name="VeriCRM"] .label-info {
+  background-color: #E6EDFE;
+  color: #2C46C0;
+}
+
+/* ── Breadcrumbs ──────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .breadcrumb {
+  background-color: transparent;
+  padding: 0;
+  margin-bottom: 12px;
+  font-size: 12px;
+}
+
+body[data-theme-name="VeriCRM"] .breadcrumb > li + li::before {
+  color: #ADADAA;
+}
+
+body[data-theme-name="VeriCRM"] .breadcrumb > .active {
+  color: #4A4A45;
+}
+
+/* ── Pagination ───────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .pagination > li > a {
+  border: 1px solid #E8E8E5;
+  color: #1A1A1A;
+  padding: 5px 10px;
+  font-size: 13px;
+}
+
+body[data-theme-name="VeriCRM"] .pagination > li > a:hover {
+  background-color: #F7F7F5;
+  border-color: #D4D4D0;
+  color: #1A1A1A;
+}
+
+body[data-theme-name="VeriCRM"] .pagination > .active > a,
+body[data-theme-name="VeriCRM"] .pagination > .active > a:hover,
+body[data-theme-name="VeriCRM"] .pagination > .active > a:focus {
+  background-color: #1A1A1A;
+  border-color: #1A1A1A;
+  color: #FFFFFF;
+}
+
+body[data-theme-name="VeriCRM"] .pagination > li:first-child > a,
+body[data-theme-name="VeriCRM"] .pagination > li:first-child > span {
+  border-radius: 7px 0 0 7px;
+}
+
+body[data-theme-name="VeriCRM"] .pagination > li:last-child > a,
+body[data-theme-name="VeriCRM"] .pagination > li:last-child > span {
+  border-radius: 0 7px 7px 0;
+}
+
+/* ── Dropdowns ────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .dropdown-menu {
+  border: 1px solid #E8E8E5;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  padding: 4px;
+  background-color: #FFFFFF;
+}
+
+body[data-theme-name="VeriCRM"] .dropdown-menu > li > a {
+  border-radius: 6px;
+  padding: 7px 12px;
+  font-size: 13px;
+  color: #1A1A1A;
+}
+
+body[data-theme-name="VeriCRM"] .dropdown-menu > li > a:hover,
+body[data-theme-name="VeriCRM"] .dropdown-menu > li > a:focus {
+  background-color: #F7F7F5;
+  color: #1A1A1A;
+}
+
+body[data-theme-name="VeriCRM"] .dropdown-menu .divider {
+  background-color: #E8E8E5;
+  margin: 4px 0;
+}
+
+/* ── Modals ───────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .modal-content {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+}
+
+body[data-theme-name="VeriCRM"] .modal-header {
+  border-bottom: 1px solid #E8E8E5;
+  padding: 16px 20px;
+  border-radius: 14px 14px 0 0;
+  background-color: #FFFFFF;
+}
+
+body[data-theme-name="VeriCRM"] .modal-header .modal-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1A1A1A;
+  letter-spacing: -0.2px;
+}
+
+body[data-theme-name="VeriCRM"] .modal-body {
+  padding: 20px;
+}
+
+body[data-theme-name="VeriCRM"] .modal-footer {
+  border-top: 1px solid #E8E8E5;
+  padding: 12px 20px;
+  background-color: #FAFAF8;
+  border-radius: 0 0 14px 14px;
+}
+
+/* ── Tabs ─────────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .nav-tabs {
+  border-bottom: 1px solid #E8E8E5;
+}
+
+body[data-theme-name="VeriCRM"] .nav-tabs > li > a {
+  color: #8A8A85;
+  border: none;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: -1px;
+}
+
+body[data-theme-name="VeriCRM"] .nav-tabs > li > a:hover {
+  color: #1A1A1A;
+  background-color: transparent;
+  border-bottom-color: #D4D4D0;
+}
+
+body[data-theme-name="VeriCRM"] .nav-tabs > li.active > a,
+body[data-theme-name="VeriCRM"] .nav-tabs > li.active > a:hover,
+body[data-theme-name="VeriCRM"] .nav-tabs > li.active > a:focus {
+  color: #1A1A1A;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid #1A1A1A;
+  font-weight: 600;
+}
+
+/* ── Alerts ───────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .alert {
+  border-radius: 8px;
+  border: none;
+  font-size: 13px;
+  padding: 10px 14px;
+}
+
+body[data-theme-name="VeriCRM"] .alert-info    { background-color: #E6EDFE; color: #1D3A9E; }
+body[data-theme-name="VeriCRM"] .alert-success { background-color: #E2F5EA; color: #1D5E35; }
+body[data-theme-name="VeriCRM"] .alert-warning { background-color: #FFF8BB; color: #7A6500; }
+body[data-theme-name="VeriCRM"] .alert-danger  { background-color: #FCE5F3; color: #8B1A6B; }
+
+/* ── Kanban ───────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .kanban-column {
+  background-color: #F7F7F5;
+  border-radius: 10px;
+  border: 1px solid #E8E8E5;
+}
+
+body[data-theme-name="VeriCRM"] .kanban-column-header {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4A4A45;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 10px 12px;
+}
+
+body[data-theme-name="VeriCRM"] .kanban-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E8E5;
+  border-radius: 8px;
+  box-shadow: none;
+  padding: 10px 12px;
+  transition: box-shadow 0.12s;
+}
+
+body[data-theme-name="VeriCRM"] .kanban-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ── Misc ─────────────────────────────────────────────────── */
+
+body[data-theme-name="VeriCRM"] .text-muted { color: #8A8A85 !important; }
+
+body[data-theme-name="VeriCRM"] .well {
+  background-color: #F7F7F5;
+  border: 1px solid #E8E8E5;
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+body[data-theme-name="VeriCRM"] hr { border-top: 1px solid #E8E8E5; }
+
+body[data-theme-name="VeriCRM"] .action-menu-item:hover { background-color: #F7F7F5; }
+
+body[data-theme-name="VeriCRM"] ::-webkit-scrollbar       { width: 6px; height: 6px; }
+body[data-theme-name="VeriCRM"] ::-webkit-scrollbar-track { background: transparent; }
+body[data-theme-name="VeriCRM"] ::-webkit-scrollbar-thumb { background-color: #D4D4D0; border-radius: 100px; }
+body[data-theme-name="VeriCRM"] ::-webkit-scrollbar-thumb:hover { background-color: #ADADAA; }
