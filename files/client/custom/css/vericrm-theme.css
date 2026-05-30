@@ -354,20 +354,67 @@ body[data-theme-name="VeriCRM"] .input-group-btn > .btn:focus {
   box-shadow: none;
 }
 
-/* ── Select2 ──────────────────────────────────────────────── */
+/* ── Selectize (EspoCRM's dropdown library) ───────────────── */
 
-body[data-theme-name="VeriCRM"] .select2-container .select2-choice,
-body[data-theme-name="VeriCRM"] .select2-container-multi .select2-choices {
-  border: 1px solid #D4D4D0;
-  border-radius: 7px;
-  background: #FFFFFF;
-  box-shadow: none;
+/* .selectize-control also gets .form-control — strip the outer border
+   so only .selectize-input (the inner element) shows the box. */
+body[data-theme-name="VeriCRM"] .selectize-control.form-control {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  height: auto !important;
+}
+
+body[data-theme-name="VeriCRM"] .selectize-input {
+  border: 1px solid #D4D4D0 !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+  background: #FFFFFF !important;
+  color: #1A1A1A !important;
+  font-size: 13.5px !important;
+  padding: 7px 10px !important;
+  min-height: unset !important;
+  cursor: pointer;
+}
+
+body[data-theme-name="VeriCRM"] .selectize-control.focus .selectize-input,
+body[data-theme-name="VeriCRM"] .selectize-input.focus {
+  border-color: #3B5BDB !important;
+  box-shadow: 0 0 0 3px rgba(59, 91, 219, 0.12) !important;
+}
+
+body[data-theme-name="VeriCRM"] .selectize-dropdown {
+  border: 1px solid #D4D4D0 !important;
+  border-top: none !important;
+  border-radius: 0 0 7px 7px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+  background: #FFFFFF !important;
+}
+
+body[data-theme-name="VeriCRM"] .selectize-dropdown .option {
+  padding: 7px 12px;
+  color: #1A1A1A;
+  font-size: 13px;
+}
+
+body[data-theme-name="VeriCRM"] .selectize-dropdown .option:hover,
+body[data-theme-name="VeriCRM"] .selectize-dropdown .active {
+  background-color: #F7F7F5 !important;
   color: #1A1A1A;
 }
 
-body[data-theme-name="VeriCRM"] .select2-container .select2-choice:hover,
-body[data-theme-name="VeriCRM"] .select2-drop {
-  border-color: #D4D4D0;
+body[data-theme-name="VeriCRM"] .selectize-dropdown .selected {
+  background-color: #E6EDFE !important;
+  color: #1A1A1A;
+}
+
+/* native <select> hidden by selectize but used elsewhere */
+body[data-theme-name="VeriCRM"] select.form-control:not(.selectized) {
+  appearance: auto;
+  height: 36px;
+  padding: 4px 10px;
+  cursor: pointer;
 }
 
 /* ── Labels / Badges / Tags ───────────────────────────────── */
